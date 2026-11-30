@@ -1,5 +1,12 @@
-Notable ROM changes 11/29:
+Notable ROM changes 11/30:
 ==============================
-backuptool: Fix a typo
-clocks: Ship the LMO clocks in the Words plugin package
-Settings: Link OmniJawsClient library
+release: Enable enable_recents_window_blur
+kernel: Evaluate dtbo find at recipe run time
+Evolver: Drop the custom clock weather toggle
+Evolver: DynamicBar: Add lyrics settings
+Evolver: Use OmniJawsClient library
+Settings: Give lock screen show-viewed toggle a default title
+telephony: RILUtils: Skip empty addresses in data call results
+fsgen: Don't glob for Make-built dtbo images
+extras: fonts: Use google-sans-text as google-sans-flex fallback
+extras: fonts: Update Google Sans
