@@ -1,0 +1,7 @@
+Notable ROM changes 12/03:
+==============================
+manifest: Forks for 2026-12 ASB
+MPEG4Extractor: Fix sample size boundary check in fragmentedRead
+Fix OOB read in C2SoftApvDec due to mismatched frame dimensions
+GameSpace: Serve three-finger state to the framework
+GameSpace: Keep three-finger suppression out of persistent settings

@@ -1999,3 +1999,8 @@ packages_apps_Evolver::Evolver: Lockscreen: Key clock styles by stable id
 packages_apps_Evolver::Evolver: Lockscreen: Drop the Text clock style
 lineage-sdk::sdk: Add SIM PIN scramble layout setting
 packages_apps_Settings::Settings: Add option to scramble SIM PIN layout
+manifest::manifest: Forks for 2026-12 ASB
+frameworks_av::MPEG4Extractor: Fix sample size boundary check in fragmentedRead
+frameworks_av::Fix OOB read in C2SoftApvDec due to mismatched frame dimensions
+packages_apps_GameSpace::GameSpace: Serve three-finger state to the framework
+packages_apps_GameSpace::GameSpace: Keep three-finger suppression out of persistent settings
