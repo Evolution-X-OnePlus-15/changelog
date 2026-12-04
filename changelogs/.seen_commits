@@ -2004,3 +2004,9 @@ frameworks_av::MPEG4Extractor: Fix sample size boundary check in fragmentedRead
 frameworks_av::Fix OOB read in C2SoftApvDec due to mismatched frame dimensions
 packages_apps_GameSpace::GameSpace: Serve three-finger state to the framework
 packages_apps_GameSpace::GameSpace: Keep three-finger suppression out of persistent settings
+packages_apps_Settings::Settings: Store face down detection in a system setting
+packages_apps_Settings::Settings: deviceinfo: Clean up the displayed device name
+packages_apps_Settings::Revert "Settings: Use GTA VI sunset gradient for the Evolution X logo"
+vendor_packages_SettingsGoogle::SettingsGoogle: Store face down detection in a system setting
+device_evolution_sepolicy::atv: system_ext: Dontaudit Netflix relabeling its app data
+vendor_evolution::version: Uprev to 12.5

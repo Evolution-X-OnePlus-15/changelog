@@ -1,0 +1,8 @@
+Notable ROM changes 12/04:
+==============================
+Settings: Store face down detection in a system setting
+Settings: deviceinfo: Clean up the displayed device name
+Revert "Settings: Use GTA VI sunset gradient for the Evolution X logo"
+SettingsGoogle: Store face down detection in a system setting
+atv: system_ext: Dontaudit Netflix relabeling its app data
+version: Uprev to 12.5
