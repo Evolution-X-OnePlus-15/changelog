@@ -2049,3 +2049,4 @@ packages_apps_Evolver::Evolver: Add the media seek bar style picker
 packages_apps_Evolver::Evolver: Quick settings: Add the shade blur switch
 packages_apps_Evolver::Evolver: Add shade layout setting
 packages_apps_Evolver::Evolver: ColorOS experience: Add the Dynamic Island part
+packages_apps_Settings::Settings: Keep individual hotspot band choices visible
