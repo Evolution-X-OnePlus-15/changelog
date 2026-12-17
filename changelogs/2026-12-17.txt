@@ -1,0 +1,3 @@
+Notable ROM changes 12/17:
+==============================
+manifest: Track our fork of sm8850 sepolicy_vndr
