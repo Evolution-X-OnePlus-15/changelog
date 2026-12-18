@@ -2125,3 +2125,7 @@ device_evolution_sepolicy::sepolicy: Add prop to make TrickyStore and PIF option
 packages_modules_Bluetooth::Fix audio interrupts and session state corrupts when codec configuration bypass during streaming
 bionic::custom_rom_hide: Add prop to make TrickyStore and PIF optional [1/5]
 manifest::manifest: Track our fork of sm8850 sepolicy_vndr
+frameworks_av::Codec2: Back off failed buffer producer transactions
+packages_apps_Evolver::Evolver: PlayIntegrityFix: Show Play Store fingerprint spoof as on by default
+packages_apps_Evolver::Evolver: PlayIntegrityFix: Account for Google Pay build spoofing
+bionic::custom_rom_hide: Serve the full build identity to DroidGuard
